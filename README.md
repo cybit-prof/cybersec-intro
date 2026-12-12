@@ -1,2 +1,2 @@
 # cybersec-intro
-Learn about cybersecurity in Jeopardy style game.  
+Learn about cybersecurity in trivia board game.  
